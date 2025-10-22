@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Fancify Shamcify</title>
+
+		<!-- link to your script file here -->
+		<script src="js/fancifymytext.js"></script>
+		
+	</head>
+
+	<body>
+		<h1>Fancify my Text</h1>
+		<!-- Your UI controls go here -->
+		<fieldset>
+			<legend>Text</legend>
+			<textarea rows="4" cols="30" id = "userText"></textarea>
+		</fieldset>
+		<fieldset>
+			<legend>Fancify</legend>
+			<button type="button"
+					onclick = "increaseFontSize()">
+				Bigger!
+			</button>
+			<input type="radio"
+				   name="fancy"
+				   id="fancy1"
+				   onchange = "addFancyStyling()"
+				   value="FancySchmancy">
+			<label for="fancy1">FancySchmancy</label>
+			<input type="radio"
+				   name="fancy"
+				   id="fancy2"
+				   value="BoringBetty"
+				   onchange = "removeFancyStyling()"
+				   checked="checked">
+			<label for="fancy2">BoringBetty</label>
+			<button type="button"
+					onclick = "applyMoo()">
+				Moo!
+			</button>
+		</fieldset>
+	</body>
+</html>
